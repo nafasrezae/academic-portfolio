@@ -5,7 +5,7 @@ export const profile = {
   headline: "Computer Engineering",
   focus: "Data Science & Machine Learning",
   status: "B.Sc. student · Prospective M.Sc. in Data Science",
-  bio: "I’m a Computer Engineering undergraduate with a strong interest in data science, signal processing, and understanding complex systems. I’m particularly curious about EEG signals and how computational methods can help uncover subtle patterns in brain activity. I enjoy exploring the intersection of mathematics, machine learning, and data analysis, especially in applications that help us better understand the human brain. I’m preparing for graduate studies in Data Science to deepen my knowledge and pursue these interests through research.",
+  bio: "I’m a computer engineering student working across machine learning, system architecture, and research—with just enough curiosity about the brain to keep things interesting. I like turning noisy data into usable models, questioning assumptions that sound too neat on paper, and poking at edge cases until I find out what actually holds up.",
   email: "your.email@example.com",
   emailIsPlaceholder: true,
   university: "University name",
