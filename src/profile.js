@@ -5,7 +5,7 @@ export const profile = {
   headline: "Computer Engineering",
   focus: "Data Science & Machine Learning",
   status: "B.Sc. student · Prospective M.Sc. in Data Science",
-  bio: "I’m a computer engineering student working across machine learning, system architecture, and research—with just enough curiosity about the brain to keep things interesting. I like turning noisy data into usable models, questioning assumptions that sound too neat on paper, and poking at edge cases until I find out what actually holds up.",
+  bio: "I’m a computer engineering student working across machine learning, system architecture, and research, with just enough curiosity about the brain to keep things interesting. I like turning noisy data into usable models, questioning assumptions that sound too neat on paper, and poking at edge cases until I find out what actually holds up.",
   email: "your.email@example.com",
   emailIsPlaceholder: true,
   university: "University name",

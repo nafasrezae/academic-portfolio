@@ -1550,3 +1550,211 @@ md-outlined-button {
     border-radius: 45% 55% 48% 52%;
   }
 }
+
+/* =========================================
+   ORBIT — ARTISTIC NAVIGATION
+   ========================================= */
+
+   .header {
+    position: relative;
+    align-items: center;
+  }
+  
+  
+  /* Navigation layout */
+  
+  .header .orbit-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: clamp(5px, 1vw, 16px);
+  }
+  
+  
+  /* Navigation links */
+  
+  .header .orbit-nav .orbit-link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    width: clamp(76px, 7vw, 100px);
+  
+    padding: 0;
+    margin: 0;
+  
+    color: #14283b;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+  
+    text-decoration: none;
+  
+    transition: transform 350ms ease,
+                color 250ms ease;
+  }
+  
+  
+  /* Remove previous navigation underline */
+  
+  .header .orbit-nav .orbit-link::before,
+  .header .orbit-nav .orbit-link::after {
+    display: none !important;
+    content: none !important;
+  }
+  
+  .header .orbit-nav .orbit-link.active {
+    border: none;
+    background: transparent;
+  }
+  
+  
+  /* Circular artwork */
+  
+  .orbit-artwork {
+    mix-blend-mode: normal;
+    isolation: isolate;
+  }
+  
+  .orbit-icon {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+  
+  
+  /* Curved text */
+  
+  .orbit-label {
+    fill: currentColor;
+  
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.8px;
+  
+    transition: fill 250ms ease;
+  }
+  
+  
+  /* Hover */
+  
+  .header .orbit-nav .orbit-link:hover {
+    color: #303fdb;
+  }
+  
+  .orbit-link:hover .orbit-icon {
+    transform: translateY(-5px);
+  }
+  
+  
+  /* Active page */
+  
+  .header .orbit-nav .orbit-link.active {
+    color: #303fdb;
+  }
+  
+  .orbit-link.active .orbit-label {
+    font-weight: 500;
+    letter-spacing: 1px;
+  }
+  
+  
+  /* Keyboard accessibility */
+  
+  .orbit-link:focus-visible {
+    outline: 1px dashed #303fdb;
+    outline-offset: 4px;
+    border-radius: 50%;
+  }
+  
+  
+  /* =========================================
+     MOBILE NAVIGATION
+     ========================================= */
+  
+  @media (max-width: 900px) {
+  
+    .header .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+  
+    .header .orbit-nav {
+      display: none;
+    }
+  
+    .header .orbit-nav.is-open {
+      position: absolute;
+  
+      top: 100%;
+      left: 0;
+      right: 0;
+  
+      z-index: 100;
+  
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+  
+      justify-items: center;
+      align-items: center;
+  
+      gap: 8px 12px;
+      padding: 18px 12px 24px;
+  
+      background: var(--paper, #f3efe3);
+  
+      border: none;
+      border-bottom: 1px solid rgba(48, 63, 219, 0.18);
+  
+      border-radius: 0 0 18px 18px;
+  
+      box-shadow: 0 14px 30px rgba(20, 40, 59, 0.06);
+    }
+  
+    .header .orbit-nav .orbit-link {
+      width: 88px;
+    }
+  
+    .orbit-label {
+      font-size: 13px;
+    }
+  }
+  
+  
+  /* Reduced motion */
+  
+  @media (prefers-reduced-motion: reduce) {
+    .orbit-link,
+    .orbit-icon,
+    .orbit-label {
+      transition: none;
+    }
+  
+    .orbit-link:hover .orbit-icon {
+      transform: none;
+    }
+  }
+  .orbit-artwork {
+    mix-blend-mode: normal;
+  }
+  
+  .orbit-icon {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+  
+  .orbit-label {
+    fill: #142942;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: .5px;
+  }
+  

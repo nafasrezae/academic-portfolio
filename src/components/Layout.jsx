@@ -8,10 +8,10 @@ export function Header({ path }) {
   return <header className="header container-shell">
     <a className="identity" href="#/" aria-label="Portfolio home">
       <span className="logo-crop" aria-hidden="true"><img
-        src={`${import.meta.env.BASE_URL}octopus-logo.png`}
-        alt="Narjes Rezaei Logo"
-        className="site-logo"
-      /></span>
+      src={`${import.meta.env.BASE_URL}octopus-logo.png`}
+      alt="Narjes Rezaei Logo"
+      className="site-logo"
+    /></span>
       <span><strong>{profile.name}</strong><small>Academic portfolio</small></span>
     </a>
     <button className="menu-toggle" type="button" aria-expanded={open} aria-controls="primary-nav" onClick={() => setOpen(o => !o)}>{open ? "Close" : "Menu"}<span aria-hidden="true">{open ? "×" : "☰"}</span></button>
